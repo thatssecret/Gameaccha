@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#101914"><title>Wildbound — Open World Survival</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="hud">
+  <header><div class="brand">WILDBOUND <span>THE UNTAMED FRONTIER</span></div><div class="topright"><span id="weather">CLEAR</span><span id="clock">DAY 01 · 08:00</span><button id="pauseBtn" class="tiny">Ⅱ</button></div></header>
+  <section class="vitals"><div><label>HEALTH</label><div class="bar"><i id="health"></i></div></div><div><label>STAMINA</label><div class="bar"><i id="stamina"></i></div></div><div><label>HUNGER</label><div class="bar"><i id="hunger"></i></div></div></section>
+  <div id="target">Explore the wilds</div>
+  <div id="inventory"><b>QUICK PACK</b><span id="items">Wood 0 · Stone 0 · Fiber 0</span></div>
+  <div id="help">WASD move · Mouse look · Shift sprint · Space jump · E gather / interact · F attack · Q ability · C craft · B build · I inventory · M map</div>
+  <div id="message" role="status"></div>
+  <div id="mobileControls"><button data-key="KeyW">▲</button><div><button data-key="KeyA">◀</button><button data-key="KeyS">▼</button><button data-key="KeyD">▶</button></div><div><button data-action="gather">GATHER</button><button data-action="attack">ATTACK</button><button data-action="ability">SKILL</button></div></div>
+</div>
+<div id="crosshair">+</div>
+<div id="start"><div class="panel"><div class="eyebrow">AN OPEN-WORLD MONSTER SURVIVAL ADVENTURE</div><h1>WILDBOUND</h1><p>Beyond the treeline, ancient powers stir. Gather, survive, and learn the ways of the wild.</p><button id="play">ENTER THE WILDS</button><small>Desktop: keyboard + mouse · Mobile: on-screen controls · Progress saves in this browser.</small></div></div>
+<div id="inventoryPanel" class="overlay hidden"><div class="panel wide"><button class="close" data-close>×</button><h2>Field inventory</h2><div id="inventoryGrid" class="inventoryGrid"></div><h3>Crafting</h3><div id="recipes" class="recipes"></div><p class="muted">Gather resources with E. Crafting consumes materials.</p></div></div>
+<div id="mapPanel" class="overlay hidden"><div class="panel"><button class="close" data-close>×</button><h2>Frontier map</h2><div class="mapLegend"><span>● Forest</span><span>● Snowlands</span><span>● Desert</span><span>● Ruins</span></div><div id="mapCanvas"></div><p class="muted">Explore to discover habitats, ruins and resource sites.</p></div></div>
+<div id="pausePanel" class="overlay hidden"><div class="panel"><h2>Journey paused</h2><button id="resume">RESUME</button><button id="saveBtn">SAVE JOURNEY</button><button id="newBtn" class="secondary">NEW JOURNEY</button><p class="muted">Settings and graphics presets are planned for a later build.</p></div></div>
+<script type="module" src="main.js"></script>
+</body></html>
